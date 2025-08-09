@@ -1,9 +1,0 @@
-{"vcs1":{"timestamp_begin":1748090990.412391029, "rt":9.23, "ut":9.45, "st":0.26}}
-{"vcselab":{"timestamp_begin":1748090999.690410524, "rt":0.24, "ut":0.18, "st":0.04}}
-{"link":{"timestamp_begin":1748090999.964864879, "rt":0.59, "ut":0.47, "st":0.13}}
-{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1748090990.000579650}
-{"VCS_COMP_START_TIME": 1748090990.000579650}
-{"VCS_COMP_END_TIME": 1748091002.723490387}
-{"VCS_USER_OPTIONS": "-l vcs.log -timescale=1ns/1ps -sverilog -ntb_opts uvm -debug_access+all -full64 -kdb -lca -P /home/cad/eda/SYNOPSYS/VERDI_2022/verdi/T-2022.06-SP1/share/PLI/VCS/LINUX64/novas.tab /home/cad/eda/SYNOPSYS/VERDI_2022/verdi/T-2022.06-SP1/share/PLI/VCS/LINUX64/pli.a ../rtl/dest_if.sv ../rtl/fifo.v ../rtl/fsm.v ../rtl/register.v ../rtl/router_top.v ../rtl/source_if.sv ../rtl/synchronizer.v +incdir+../tb +incdir+../destination +incdir+../source ../tb/router_pkg.sv ../tb/top.sv"}
-{"vcs1": {"peak_mem": 2999478}}
-{"stitch_vcselab": {"peak_mem": 2999767}}
