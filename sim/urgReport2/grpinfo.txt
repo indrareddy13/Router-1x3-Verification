@@ -1,0 +1,186 @@
+Group : router_pkg::scoreboard::dest_cov_group
+
+===============================================================================
+Group : router_pkg::scoreboard::dest_cov_group
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 16.67 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home1/BPRN11/IRUdumula/VLSI_RN/Projects/Router_1x3_Verification/sim/../tb/scoreboard.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   router_pkg::scoreboard::dest_cov_group
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 6        5         1       16.67   
+
+
+Variables for Group  router_pkg::scoreboard::dest_cov_group
+
+
+VARIABLE       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+ADDR           3        2         1       33.33   100  1      1        0                    
+PAYLOAD_LENGTH 3        3         0       0.00    100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable ADDR
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        2         1       33.33   
+
+
+User Defined Bins for ADDR
+
+
+Uncovered bins
+
+NAME  COUNT AT LEAST NUMBER 
+addr2 0     1        1      
+addr1 0     1        1      
+
+
+Covered bins
+
+NAME  COUNT AT LEAST 
+addr0 1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable PAYLOAD_LENGTH
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        3         0       0.00    
+
+
+User Defined Bins for PAYLOAD_LENGTH
+
+
+Uncovered bins
+
+NAME         COUNT AT LEAST NUMBER 
+large_packet 0     1        1      
+mid_packet   0     1        1      
+small_packet 0     1        1      
+
+
+Group : router_pkg::scoreboard::source_cov_group
+
+===============================================================================
+Group : router_pkg::scoreboard::source_cov_group
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 38.89 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home1/BPRN11/IRUdumula/VLSI_RN/Projects/Router_1x3_Verification/sim/../tb/scoreboard.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   router_pkg::scoreboard::source_cov_group
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 8        5         3       38.89   
+
+
+Variables for Group  router_pkg::scoreboard::source_cov_group
+
+
+VARIABLE       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+ADDR           3        2         1       33.33   100  1      1        0                    
+PAYLOAD_LENGTH 3        2         1       33.33   100  1      1        0                    
+ERROR          2        1         1       50.00   100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable ADDR
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        2         1       33.33   
+
+
+User Defined Bins for ADDR
+
+
+Uncovered bins
+
+NAME  COUNT AT LEAST NUMBER 
+addr1 0     1        1      
+addr0 0     1        1      
+
+
+Covered bins
+
+NAME  COUNT AT LEAST 
+addr2 1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable PAYLOAD_LENGTH
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        2         1       33.33   
+
+
+User Defined Bins for PAYLOAD_LENGTH
+
+
+Uncovered bins
+
+NAME         COUNT AT LEAST NUMBER 
+large_packet 0     1        1      
+mid_packet   0     1        1      
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+small_packet 1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable ERROR
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        1         1       50.00   
+
+
+User Defined Bins for ERROR
+
+
+Uncovered bins
+
+NAME  COUNT AT LEAST NUMBER 
+error 0     1        1      
+
+
+Covered bins
+
+NAME     COUNT AT LEAST 
+no_error 1     1        
+
+
